@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Winter Fashion BD - শীতের গেঞ্জি ও কম্ব প্যাক</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Hind Siliguri', sans-serif;
+            background-color: #f8fafc;
+        }
+        .modal-bg {
+            background-color: rgba(15, 23, 42, 0.75);
+            backdrop-filter: blur(4px);
+        }
+        .line-clamp-2 {
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+        }
+    </style>
+</head>
+<body class="text-slate-800 pb-20">
+
+    <!-- Top Announcement Bar -->
+    <div class="bg-slate-900 text-white text-center py-2 px-4 text-sm font-medium">
+        ❄️ শীতের স্পেশাল কম্ব প্যাক অফার! সারা বাংলাদেশে ক্যাশ অন ডেলিভারি সুবিধা 🚚
+    </div>
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2 cursor-pointer" onclick="scrollToTop()">
+                <div class="bg-blue-600 text-white w-10 h-10 rounded-lg flex items-center justify-center font-bold text-xl">
+                    <i class="fas fa-snowflake"></i>
+                </div>
+                <div>
+                    <h1 id="shop-name-display" class="text-xl font-bold text-slate-900 leading-tight">উইন্টার ফ্যাশন বিডি</h1>
+                    <p class="text-xs text-slate-500">প্রিমিয়াম শীতের গেঞ্জি কালেকশন</p>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-2 sm:gap-3">
+                <a id="header-call-btn" href="tel:01852194870" class="hidden sm:flex items-center gap-2 bg-green-50 text-green-700 border border-green-200 px-3 py-1.5 rounded-lg font-semibold text-sm hover:bg-green-100 transition">
+                    <i class="fas fa-phone-alt"></i> <span id="header-phone-text">01852194870</span>
+                </a>
+                <button onclick="openAdminLogin()" class="bg-slate-800 text-white px-3.5 py-2 rounded-lg text-sm font-medium hover:bg-slate-700 transition flex items-center gap-1.5">
+                    <i class="fas fa-user-shield"></i> <span>অ্যাডমিন প্যানেল</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Banner -->
+    <section class="bg-gradient-to-r from-blue-900 via-slate-900 to-blue-950 text-white py-12 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="md:w-3/5 space-y-4 text-center md:text-left">
+                <span class="inline-block bg-blue-500/20 border border-blue-400/30 text-blue-200 px-3 py-1 rounded-full text-sm font-medium">
+                    🔥 ১০০% এক্সপোর্ট কোয়ালিটি ফ্লিস ও কটন গেঞ্জি
+                </span>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-bold leading-tight">
+                    সেরা মানের শীতের গেঞ্জি ও <span class="text-amber-400">কম্ব প্যাক</span> এখন হাতের নাগালে!
+                </h2>
+                <p class="text-slate-300 text-base sm:text-lg max-w-xl mx-auto md:mx-0">
+                    আরামদায়ক ও স্টাইলিশ ফুল স্লিভ সোয়েটশার্ট, হুডি এবং ৩ পিসের কম্ব প্যাকে পাচ্ছেন বিশেষ ছাড়। পণ্য হাতে পেয়ে টাকা পরিশোধ করুন।
+                </p>
+                <div class="pt-2 flex flex-wrap justify-center md:justify-start gap-3">
+                    <a href="#products-section" class="bg-amber-500 hover:bg-amber-600 text-slate-950 font-bold px-6 py-3 rounded-xl shadow-lg transition flex items-center gap-2">
+                        <i class="fas fa-shopping-bag"></i> কালেকশন দেখুন
+                    </a>
+                    <a id="hero-wa-btn" href="https://wa.me/8801852194870?text=আসসালামু%20আলাইকুম,%20আমি%20শীতের%20গেঞ্জি%20সম্পর্কে%20জানতে%20চাই।" target="_blank" class="bg-green-600 hover:bg-green-700 text-white font-semibold px-6 py-3 rounded-xl shadow-lg transition flex items-center gap-2">
+                        <i class="fab fa-whatsapp text-xl"></i> হোয়াটসঅ্যাপে কথা বলুন
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-2/5 flex justify-center">
+                <div class="bg-white/10 backdrop-blur-md border border-white/20 p-5 rounded-2xl max-w-xs w-full text-center space-y-3">
+                    <div class="text-amber-400 text-4xl"><i class="fas fa-tags"></i></div>
+                    <h3 class="text-xl font-bold">কম্ব প্যাক স্পেশাল!</h3>
+                    <p class="text-sm text-slate-200">৩টি প্রিমিয়াম শীতের গেঞ্জি একসাথে নিলেই পাচ্ছেন আকর্ষণীয় ডিসকাউন্ট ও ফ্রি গিফট।</p>
+                    <div class="bg-slate-900/60 py-2 px-3 rounded-lg text-sm font-semibold text-green-400">
+                        <i class="fas fa-check-circle"></i> ক্যাশ অন ডেলিভারি সারা দেশে
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search & Category Filter -->
+    <section id="products-section" class="max-w-6xl mx-auto px-4 pt-10 pb-6">
+        <div class="flex flex-col md:flex-row justify-between items-center gap-4 mb-8">
+            <div class="flex flex-wrap justify-center gap-2" id="category-filters">
+                <button onclick="filterCategory('all')" class="cat-btn active bg-blue-600 text-white px-4 py-2 rounded-lg font-medium text-sm transition" data-cat="all">সব প্রোডাক্ট</button>
+                <button onclick="filterCategory('combo')" class="cat-btn bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 px-4 py-2 rounded-lg font-medium text-sm transition" data-cat="combo">কম্ব প্যাক</button>
+                <button onclick="filterCategory('single')" class="cat-btn bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 px-4 py-2 rounded-lg font-medium text-sm transition" data-cat="single">সিঙ্গেল শীতের গেঞ্জি</button>
+            </div>
+
+            <div class="relative w-full md:w-72">
+                <input type="text" id="search-input" onkeyup="renderProducts()" placeholder="প্রোডাক্ট খুঁজুন..." class="w-full pl-10 pr-4 py-2 bg-white border border-slate-300 rounded-lg text-sm focus:outline-none focus:border-blue-500">
+                <i class="fas fa-search absolute left-3.5 top-2.5 text-slate-400"></i>
+            </div>
+        </div>
+
+        <!-- Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Products injected by JS -->
+        </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="max-w-6xl mx-auto px-4 py-10 border-t border-slate-200">
+        <div class="flex flex-col sm:flex-row justify-between items-center mb-6 gap-3">
+            <div>
+                <h2 class="text-2xl font-bold text-slate-900">কাস্টমারদের মতামত ও রিভিউ</h2>
+                <p class="text-sm text-slate-500">আমাদের পণ্য ব্যবহার করে কাস্টমাররা যা বলেছেন</p>
+            </div>
+            <button onclick="openReviewModal()" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-semibold transition flex items-center gap-2">
+                <i class="fas fa-star"></i> রিভিউ লিখুন
+            </button>
+        </div>
+
+        <div id="reviews-grid" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+            <!-- Reviews injected by JS -->
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer class="bg-slate-900 text-slate-300 py-10 px-4 mt-8">
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div>
+                <h3 id="footer-shop-name" class="text-xl font-bold text-white mb-2">উইন্টার ফ্যাশন বিডি</h3>
+                <p class="text-sm text-slate-400">আমরা দিচ্ছি সেরা মানের শীতের গেঞ্জি এবং কম্ব প্যাক। পণ্যের মান যাচাই করে ডেলিভারি ম্যানকে টাকা পরিশোধ করার সুবিধা রয়েছে।</p>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-2">সরাসরি যোগাযোগ</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="fas fa-phone-alt text-green-400 mr-2"></i> মোবাইল: <a id="footer-phone-link" href="tel:01852194870" class="text-white font-semibold hover:underline">01852194870</a></li>
+                    <li><i class="fab fa-whatsapp text-green-400 mr-2"></i> হোয়াটসঅ্যাপ: <a id="footer-wa-link" href="https://wa.me/8801852194870" target="_blank" class="text-white font-semibold hover:underline">01852194870</a></li>
+                    <li><i class="fas fa-truck text-amber-400 mr-2"></i> ডেলিভারি: ঢাকা সিটিতে ৭০৳, ঢাকার বাইরে ১৩০৳</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-lg font-semibold text-white mb-2">দ্রুত অর্ডার</h4>
+                <p class="text-sm text-slate-400 mb-3">যেকোনো সাহায্যের জন্য সরাসরি কল বা হোয়াটসঅ্যাপ মেসেজ দিন।</p>
+                <div class="flex gap-3">
+                    <a id="footer-call-btn" href="tel:01852194870" class="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2 rounded-lg text-sm font-semibold">কল করুন</a>
+                    <a id="footer-wa-btn" href="https://wa.me/8801852194870" target="_blank" class="bg-green-600 hover:bg-green-700 text-white px-4 py-2 rounded-lg text-sm font-semibold">হোয়াটসঅ্যাপ</a>
+                </div>
+            </div>
+        </div>
+        <div class="text-center text-xs text-slate-500 mt-8 pt-6 border-t border-slate-800">
+            &copy; ২০২৬ সর্বস্বত্ব সংরক্ষিত | আমাদের ফেসবুক পেজের সাথে যুক্ত থাকুন
+        </div>
+    </footer>
+
+    <!-- Floating Call & WhatsApp Buttons -->
+    <div class="fixed bottom-4 right-4 z-40 flex flex-col gap-2.5">
+        <a id="float-call-btn" href="tel:01852194870" title="সরাসরি কল করুন" class="bg-blue-600 hover:bg-blue-700 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center text-xl transition transform hover:scale-105">
+            <i class="fas fa-phone-alt"></i>
+        </a>
+        <a id="float-wa-btn" href="https://wa.me/8801852194870?text=হ্যালো,%20আমি%20শীতের%20গেঞ্জি%20অর্ডার%20করতে%20চাই।" target="_blank" title="হোয়াটসঅ্যাপ মেসেজ" class="bg-green-500 hover:bg-green-600 text-white w-12 h-12 rounded-full shadow-lg flex items-center justify-center text-2xl transition transform hover:scale-105">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+    </div>
+
+    <!-- MODAL 1: Product Detail & Order Form -->
+    <div id="product-modal" class="fixed inset-0 modal-bg z-50 hidden flex items-center justify-center p-3 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-3xl w-full overflow-hidden shadow-2xl my-auto max-h-[92vh] flex flex-col">
+            <div class="flex justify-between items-center px-5 py-3.5 border-b border-slate-200 bg-slate-50">
+                <h3 class="font-bold text-lg text-slate-800">প্রোডাক্ট বিবরণ ও অর্ডার ফর্ম</h3>
+                <button onclick="closeProductModal()" class="text-slate-500 hover:text-red-600 text-xl"><i class="fas fa-times"></i></button>
+            </div>
+            
+            <div class="p-5 overflow-y-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Product Details -->
+                <div>
+                    <img id="modal-prod-img" src="" alt="Product" class="w-full h-64 object-cover rounded-xl border border-slate-200 mb-3">
+                    <span id="modal-prod-badge" class="inline-block bg-amber-100 text-amber-800 text-xs font-bold px-2.5 py-1 rounded mb-2">কম্ব প্যাক</span>
+                    <h4 id="modal-prod-title" class="text-xl font-bold text-slate-900"></h4>
+                    <div class="flex items-baseline gap-2 my-2">
+                        <span id="modal-prod-price" class="text-2xl font-bold text-blue-600"></span>
+                        <span id="modal-prod-old-price" class="text-sm text-slate-400 line-through"></span>
+                    </div>
+                    <p id="modal-prod-desc" class="text-sm text-slate-600 leading-relaxed mb-4"></p>
+                    
+                    <div class="bg-slate-50 p-3 rounded-lg border border-slate-200 text-xs text-slate-700 space-y-1">
+                        <div><i class="fas fa-check text-green-600 mr-1"></i> ১০০% কালার গ্যারান্টি ও আরামদায়ক কাপড়</div>
+                        <div><i class="fas fa-check text-green-600 mr-1"></i> সাইজ: M, L, XL (অর্ডার ফর্মে সিলেক্ট করুন)</div>
+                        <div><i class="fas fa-check text-green-600 mr-1"></i> ডেলিভারি ম্যানের সামনে চেক করে নেওয়ার সুযোগ</div>
+                    </div>
+                </div>
+
+                <!-- Order Form -->
+                <div class="bg-blue-50/60 p-4 rounded-xl border border-blue-100">
+                    <h5 class="font-bold text-slate-900 mb-3 flex items-center gap-2">
+                        <i class="fas fa-shopping-cart text-blue-600"></i> ক্যাশ অন ডেলিভারিতে অর্ডার করুন
+                    </h5>
+                    <form id="order-form" onsubmit="submitOrder(event)" class="space-y-3 text-sm">
+                        <input type="hidden" id="order-prod-id">
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">আপনার নাম *</label>
+                            <input type="text" id="cust-name" required placeholder="সম্পূর্ণ নাম লিখুন" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-blue-500">
+                        </div>
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">মোবাইল নম্বর *</label>
+                            <input type="tel" id="cust-phone" required placeholder="01XXXXXXXXX" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-blue-500">
+                        </div>
+                        <div class="grid grid-cols-2 gap-2">
+                            <div>
+                                <label class="block font-medium text-slate-700 mb-1">সাইজ *</label>
+                                <select id="cust-size" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-blue-500">
+                                    <option value="M">M (মিডিয়াম)</option>
+                                    <option value="L" selected>L (লার্জ)</option>
+                                    <option value="XL">XL (এক্সট্রা লার্জ)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-medium text-slate-700 mb-1">পরিমাণ *</label>
+                                <input type="number" id="cust-qty" value="1" min="1" max="20" onchange="updateBill()" onkeyup="updateBill()" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-blue-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">ডেলিভারি এলাকা *</label>
+                            <select id="cust-area" onchange="updateBill()" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-blue-500">
+                                <option value="70">ঢাকা সিটির ভেতরে (৭০ টাকা)</option>
+                                <option value="130">ঢাকা সিটির বাইরে সারা বাংলাদেশ (১৩০ টাকা)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block font-medium text-slate-700 mb-1">সম্পূর্ণ ঠিকানা *</label>
+                            <textarea id="cust-address" required rows="2" placeholder="বাসা নং, রোড, থানা, জেলা লিখুন" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg focus:outline-none focus:border-blue-500"></textarea>
+                        </div>
+
+                        <!-- Bill Summary -->
+                        <div class="bg-white p-3 rounded-lg border border-slate-200 space-y-1 text-xs">
+                            <div class="flex justify-between">
+                                <span>প্রোডাক্ট মূল্য:</span>
+                                <span id="bill-subtotal" class="font-semibold">০ ৳</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span>ডেলিভারি চার্জ:</span>
+                                <span id="bill-delivery" class="font-semibold">৭০ ৳</span>
+                            </div>
+                            <div class="flex justify-between text-sm font-bold text-blue-700 pt-1 border-t border-slate-100">
+                                <span>সর্বমোট বিল:</span>
+                                <span id="bill-total">০ ৳</span>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-lg shadow transition">
+                            অর্ডার কনফার্ম করুন
+                        </button>
+                        <button type="button" onclick="orderViaWhatsApp()" class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-2 rounded-lg transition flex items-center justify-center gap-2">
+                            <i class="fab fa-whatsapp text-lg"></i> সরাসরি হোয়াটসঅ্যাপে অর্ডার পাঠান
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: Add Review Modal -->
+    <div id="review-modal" class="fixed inset-0 modal-bg z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-md w-full p-5 shadow-2xl">
+            <div class="flex justify-between items-center mb-4">
+                <h3 class="font-bold text-lg">আপনার রিভিউ দিন</h3>
+                <button onclick="closeReviewModal()" class="text-slate-500 hover:text-red-600"><i class="fas fa-times"></i></button>
+            </div>
+            <form onsubmit="submitReview(event)" class="space-y-3 text-sm">
+                <div>
+                    <label class="block font-medium mb-1">আপনার নাম *</label>
+                    <input type="text" id="rev-name" required placeholder="যেমন: তানভীর আহমেদ" class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">রেটিং দিন</label>
+                    <select id="rev-rating" class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                        <option value="5">⭐⭐⭐⭐⭐ (৫ স্টার - অসাধারণ)</option>
+                        <option value="4">⭐⭐⭐⭐ (৪ স্টার - ভালো)</option>
+                        <option value="3">⭐⭐⭐ (৩ স্টার - মোটামুটি)</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">মতামত লিখুন *</label>
+                    <textarea id="rev-comment" required rows="3" placeholder="কাপড়ের মান ও ডেলিভারি সম্পর্কে লিখুন..." class="w-full px-3 py-2 border border-slate-300 rounded-lg"></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2.5 rounded-lg">রিভিউ সাবমিট করুন</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL 3: Admin Login -->
+    <div id="admin-login-modal" class="fixed inset-0 modal-bg z-50 hidden flex items-center justify-center p-4">
+        <div class="bg-white rounded-2xl max-w-sm w-full p-6 shadow-2xl text-center">
+            <div class="w-12 h-12 bg-slate-900 text-white rounded-full flex items-center justify-center mx-auto mb-3 text-xl">
+                <i class="fas fa-lock"></i>
+            </div>
+            <h3 class="font-bold text-lg mb-1">অ্যাডমিন কন্ট্রোল প্যানেল</h3>
+            <p class="text-xs text-slate-500 mb-4">প্রবেশ করতে পিন কোড দিন (ডিফল্ট পিন: 1234)</p>
+            <input type="password" id="admin-pin-input" placeholder="পিন কোড লিখুন" class="w-full px-4 py-2 border border-slate-300 rounded-lg text-center text-lg tracking-widest mb-3">
+            <div class="flex gap-2">
+                <button onclick="closeAdminLogin()" class="w-1/2 bg-slate-200 text-slate-800 py-2 rounded-lg font-medium">বাতিল</button>
+                <button onclick="verifyAdminPin()" class="w-1/2 bg-slate-900 text-white py-2 rounded-lg font-medium">লগইন</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 4: Admin Control Panel Dashboard -->
+    <div id="admin-dashboard-modal" class="fixed inset-0 modal-bg z-50 hidden flex items-center justify-center p-2 sm:p-4 overflow-y-auto">
+        <div class="bg-white rounded-2xl max-w-5xl w-full overflow-hidden shadow-2xl my-auto max-h-[94vh] flex flex-col">
+            <div class="flex justify-between items-center px-5 py-3.5 bg-slate-900 text-white">
+                <div class="flex items-center gap-2">
+                    <i class="fas fa-cogs text-amber-400"></i>
+                    <h3 class="font-bold text-lg">অ্যাডমিন কন্ট্রোল প্যানেল</h3>
+                </div>
+                <button onclick="closeAdminDashboard()" class="text-slate-300 hover:text-white text-xl"><i class="fas fa-times"></i></button>
+            </div>
+
+            <!-- Admin Tabs -->
+            <div class="flex flex-wrap border-b border-slate-200 bg-slate-100 px-4 pt-2 gap-2 text-sm font-medium">
+                <button onclick="switchAdminTab('products')" id="tab-btn-products" class="admin-tab-btn bg-white text-blue-600 px-4 py-2 rounded-t-lg border-t border-x border-slate-200">প্রোডাক্ট ও গ্যালারি ছবি</button>
+                <button onclick="switchAdminTab('orders')" id="tab-btn-orders" class="admin-tab-btn text-slate-600 px-4 py-2 rounded-t-lg">অর্ডার লিস্ট (<span id="admin-order-count">0</span>)</button>
+                <button onclick="switchAdminTab('reviews')" id="tab-btn-reviews" class="admin-tab-btn text-slate-600 px-4 py-2 rounded-t-lg">রিভিউ ম্যানেজ</button>
+                <button onclick="switchAdminTab('settings')" id="tab-btn-settings" class="admin-tab-btn text-slate-600 px-4 py-2 rounded-t-lg">শপ সেটিংস ও ব্যাকআপ</button>
+            </div>
+
+            <div class="p-5 overflow-y-auto flex-1 space-y-6">
+                
+                <!-- TAB 1: Products & Gallery Image Upload -->
+                <div id="admin-tab-products" class="space-y-6">
+                    <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                        <h4 id="form-prod-heading" class="font-bold text-slate-800 mb-3">নতুন প্রোডাক্ট / কম্ব প্যাক যোগ করুন</h4>
+                        <form onsubmit="saveProduct(event)" class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+                            <input type="hidden" id="edit-prod-id">
+                            <div>
+                                <label class="block font-medium mb-1">প্রোডাক্টের নাম *</label>
+                                <input type="text" id="prod-title" required placeholder="যেমন: ৩ পিস প্রিমিয়াম শীতের গেঞ্জি কম্ব" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block font-medium mb-1">ক্যাটাগরি *</label>
+                                <select id="prod-cat" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg">
+                                    <option value="combo">কম্ব প্যাক</option>
+                                    <option value="single">সিঙ্গেল শীতের গেঞ্জি</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block font-medium mb-1">বিক্রয় মূল্য (টাকা) *</label>
+                                <input type="number" id="prod-price" required placeholder="950" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg">
+                            </div>
+                            <div>
+                                <label class="block font-medium mb-1">আগের দাম (ডিসকাউন্ট দেখানোর জন্য)</label>
+                                <input type="number" id="prod-old-price" placeholder="1350" class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg">
+                            </div>
+                            
+                            <!-- Gallery Upload Section -->
+                            <div class="md:col-span-2 bg-blue-50 p-3 rounded-lg border border-blue-200">
+                                <label class="block font-bold text-blue-900 mb-1">
+                                    <i class="fas fa-images mr-1"></i> গ্যালারি থেকে প্রোডাক্টের ছবি সিলেক্ট করুন *
+                                </label>
+                                <input type="file" id="prod-gallery-input" accept="image/*" onchange="handleGalleryImageUpload(event)" class="w-full text-sm text-slate-700 file:mr-4 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-sm file:font-semibold file:bg-blue-600 file:text-white hover:file:bg-blue-700 cursor-pointer">
+                                <p class="text-xs text-slate-500 mt-1">ফোনের গ্যালারি বা কম্পিউটার থেকে ছবি বেছে নিলে অটোমেটিক অপ্টিমাইজ হয়ে সেভ হবে।</p>
+                                
+                                <div class="mt-2 flex items-center gap-3">
+                                    <img id="prod-img-preview" src="" alt="Preview" class="w-20 h-20 object-cover rounded-lg border border-slate-300 hidden">
+                                    <input type="text" id="prod-img-url" placeholder="অথবা ছবির সরাসরি লিংক দিন..." class="flex-1 px-3 py-2 bg-white border border-slate-300 rounded-lg text-xs">
+                                </div>
+                            </div>
+
+                            <div class="md:col-span-2">
+                                <label class="block font-medium mb-1">প্রোডাক্টের বিস্তারিত বিবরণ *</label>
+                                <textarea id="prod-desc" required rows="2" placeholder="কাপড়ের ধরন, জিএসএম, কালার এবং কম্ব প্যাকে কী কী থাকছে তা লিখুন..." class="w-full px-3 py-2 bg-white border border-slate-300 rounded-lg"></textarea>
+                            </div>
+                            <div class="md:col-span-2 flex gap-2">
+                                <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold px-5 py-2 rounded-lg">প্রোডাক্ট সেভ করুন</button>
+                                <button type="button" onclick="resetProductForm()" class="bg-slate-200 text-slate-700 px-4 py-2 rounded-lg">রিসেট</button>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-slate-800 mb-3">বর্তমান প্রোডাক্ট তালিকা</h4>
+                        <div id="admin-product-list" class="space-y-2">
+                            <!-- Admin Product items -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- TAB 2: Orders -->
+                <div id="admin-tab-orders" class="hidden space-y-3">
+                    <div class="flex justify-between items-center">
+                        <h4 class="font-bold text-slate-800">কাস্টমারদের অর্ডার তালিকা</h4>
+                        <button onclick="clearAllOrders()" class="text-xs text-red-600 hover:underline">সব অর্ডার মুছুন</button>
+                    </div>
+                    <div id="admin-orders-list" class="space-y-3">
+                        <!-- Orders injected here -->
+                    </div>
+                </div>
+
+                <!-- TAB 3: Reviews -->
+                <div id="admin-tab-reviews" class="hidden space-y-3">
+                    <h4 class="font-bold text-slate-800">কাস্টমার রিভিউ পরিচালনা</h4>
+                    <div id="admin-reviews-list" class="space-y-2">
+                        <!-- Reviews injected here -->
+                    </div>
+                </div>
+
+                <!-- TAB 4: Settings & Export -->
+                <div id="admin-tab-settings" class="hidden space-y-5">
+                    <form onsubmit="saveShopSettings(event)" class="space-y-3 text-sm max-w-lg">
+                        <h4 class="font-bold text-slate-800">দোকানের তথ্য ও যোগাযোগ নম্বর পরিবর্তন</h4>
+                        <div>
+                            <label class="block font-medium mb-1">দোকানের নাম</label>
+                            <input type="text" id="set-shop-name" required class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block font-medium mb-1">কল ও হোয়াটসঅ্যাপ নম্বর (১১ ডিজিট)</label>
+                            <input type="text" id="set-phone" required class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                        </div>
+                        <div>
+                            <label class="block font-medium mb-1">নতুন অ্যাডমিন পিন কোড</label>
+                            <input type="text" id="set-pin" required class="w-full px-3 py-2 border border-slate-300 rounded-lg">
+                        </div>
+                        <button type="submit" class="bg-slate-900 text-white font-bold px-5 py-2 rounded-lg">সেটিংস সেভ করুন</button>
+                    </form>
+
+                    <div class="bg-amber-50 border border-amber-200 p-4 rounded-xl">
+                        <h4 class="font-bold text-amber-900 mb-1"><i class="fas fa-download mr-1"></i> আপডেট করা ওয়েবসাইট ফাইল ডাউনলোড (ফেসবুকে শেয়ারের জন্য)</h4>
+                        <p class="text-xs text-amber-800 mb-3">আপনি গ্যালারি থেকে নতুন ছবি বা প্রোডাক্ট যোগ করার পর নিচের বাটনে ক্লিক করলে আপনার সব নতুন ছবিসহ একটি নতুন HTML ফাইল ডাউনলোড হবে। সেটি হোস্টিংয়ে আপলোড করলে ফেসবুকের কাস্টমাররাও আপনার নতুন ছবি দেখতে পাবেন।</p>
+                        <button onclick="exportUpdatedHtmlFile()" class="bg-amber-600 hover:bg-amber-700 text-white font-bold px-4 py-2 rounded-lg text-sm">
+                            নতুন ছবিসহ HTML ফাইল ডাউনলোড করুন
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Default Data
+        const defaultSettings = {
+            shopName: "উইন্টার ফ্যাশন বিডি",
+            phone: "01852194870",
+            pin: "1234"
+        };
+
+        const defaultProducts = [
+            {
+                id: 101,
+                title: "৩ পিস প্রিমিয়াম শীতের গেঞ্জি কম্ব প্যাক",
+                category: "combo",
+                price: 990,
+                oldPrice: 1450,
+                image: "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=600&q=80",
+                desc: "কালো, নেভি ব্লু এবং অ্যাশ কালারের ৩টি এক্সপোর্ট কোয়ালিটি ফুল স্লিভ সোয়েটশার্ট। ২৮০ GSM ফ্লিস কটন কাপড়, যা শীতে দারুণ উষ্ণতা দেয়।"
+            },
+            {
+                id: 102,
+                title: "২ পিস স্টাইলিশ উইন্টার সোয়েটশার্ট কম্ব",
+                category: "combo",
+                price: 690,
+                oldPrice: 950,
+                image: "https://images.unsplash.com/photo-1614975059251-992f11792b9f?auto=format&fit=crop&w=600&q=80",
+                desc: "মেরুন ও অলিভ গ্রিন কালারের ২টি প্রিমিয়াম শীতের গেঞ্জি কম্ব। ১০০% কালার ও স্টিচ গ্যারান্টি।"
+            },
+            {
+                id: 103,
+                title: "প্রিমিয়াম ব্ল্যাক ফুল স্লিভ শীতের গেঞ্জি",
+                category: "single",
+                price: 380,
+                oldPrice: 520,
+                image: "https://images.unsplash.com/photo-1578587018452-892bacefd3f2?auto=format&fit=crop&w=600&q=80",
+                desc: "সফট ইনসাইড ব্রাশড কটন ফ্যাব্রিক। ক্যাজুয়াল বা অফিস ব্যবহারের জন্য অত্যন্ত আরামদায়ক।"
+            }
+        ];
+
+        const defaultReviews = [
+            { id: 1, name: "রাশেদুল ইসলাম", rating: 5, comment: "৩ পিসের কম্ব প্যাকটা নিয়েছিলাম। কাপড়ের মান আলহামদুলিল্লাহ অনেক ভালো, শীতে পরার জন্য একদম পারফেক্ট।" },
+            { id: 2, name: "সাকিব আল হাসান", rating: 5, comment: "অর্ডার করার ২ দিনের মধ্যেই হাতে পেয়েছি। কালার এবং সাইজ একদম ঠিক ছিল।" },
+            { id: 3, name: "মেহেদী হাসান", rating: 4, comment: "দাম অনুযায়ী গেঞ্জিগুলোর ফিনিশিং খুব সুন্দর। ধন্যবাদ।" }
+        ];
+
+        // Load from localStorage or embedded state
+        let settings = JSON.parse(localStorage.getItem('ws_settings')) || defaultSettings;
+        let products = JSON.parse(localStorage.getItem('ws_products')) || defaultProducts;
+        let orders = JSON.parse(localStorage.getItem('ws_orders')) || [];
+        let reviews = JSON.parse(localStorage.getItem('ws_reviews')) || defaultReviews;
+
+        let currentCategory = 'all';
+        let selectedProduct = null;
+        let uploadedBase64Image = "";
+
+        // Initialize Page
+        function init() {
+            applySettings();
+            renderProducts();
+            renderReviews();
+        }
+
+        function applySettings() {
+            document.getElementById('shop-name-display').innerText = settings.shopName;
+            document.getElementById('footer-shop-name').innerText = settings.shopName;
+            document.getElementById('header-phone-text').innerText = settings.phone;
+            document.getElementById('footer-phone-link').innerText = settings.phone;
+            document.getElementById('footer-wa-link').innerText = settings.phone;
+
+            const telHref = `tel:${settings.phone}`;
+            const waClean = settings.phone.startsWith('0') ? '88' + settings.phone : settings.phone;
+            const waHref = `https://wa.me/${waClean}?text=${encodeURIComponent('আসসালামু আলাইকুম, আমি শীতের গেঞ্জি সম্পর্কে জানতে চাই।')}`;
+
+            document.getElementById('header-call-btn').href = telHref;
+            document.getElementById('footer-phone-link').href = telHref;
+            document.getElementById('footer-call-btn').href = telHref;
+            document.getElementById('float-call-btn').href = telHref;
+
+            document.getElementById('hero-wa-btn').href = waHref;
+            document.getElementById('footer-wa-link').href = waHref;
+            document.getElementById('footer-wa-btn').href = waHref;
+            document.getElementById('float-wa-btn').href = waHref;
+        }
+
+        function filterCategory(cat) {
+            currentCategory = cat;
+            document.querySelectorAll('.cat-btn').forEach(btn => {
+                if (btn.dataset.cat === cat) {
+                    btn.className = "cat-btn active bg-blue-600 text-white px-4 py-2 rounded-lg font-medium text-sm transition";
+                } else {
+                    btn.className = "cat-btn bg-white text-slate-700 border border-slate-200 hover:bg-slate-50 px-4 py-2 rounded-lg font-medium text-sm transition";
+                }
+            });
+            renderProducts();
+        }
+
+        function renderProducts() {
+            const grid = document.getElementById('product-grid');
+            const search = document.getElementById('search-input').value.toLowerCase();
+            grid.innerHTML = '';
+
+            const filtered = products.filter(p => {
+                const matchCat = currentCategory === 'all' || p.category === currentCategory;
+                const matchSearch = p.title.toLowerCase().includes(search) || p.desc.toLowerCase().includes(search);
+                return matchCat && matchSearch;
+            });
+
+            if (filtered.length === 0) {
+                grid.innerHTML = `<div class="col-span-full text-center py-12 text-slate-500">কোনো প্রোডাক্ট পাওয়া যায়নি।</div>`;
+                return;
+            }
+
+            filtered.forEach(p => {
+                const badgeText = p.category === 'combo' ? '🔥 কম্ব প্যাক' : 'শীতের গেঞ্জি';
+                const badgeClass = p.category === 'combo' ? 'bg-amber-500 text-slate-950' : 'bg-blue-600 text-white';
+                const oldPriceHtml = p.oldPrice ? `<span class="text-sm text-slate-400 line-through">${p.oldPrice} ৳</span>` : '';
+
+                grid.innerHTML += `
+                    <div class="bg-white rounded-2xl border border-slate-200 overflow-hidden shadow-sm hover:shadow-md transition flex flex-col">
+                        <div class="relative cursor-pointer" onclick="openProductModal(${p.id})">
+                            <img src="${p.image}" alt="${p.title}" class="w-full h-60 object-cover">
+                            <span class="absolute top-3 left-3 ${badgeClass} text-xs font-bold px-2.5 py-1 rounded-md shadow">${badgeText}</span>
+                        </div>
+                        <div class="p-4 flex-1 flex flex-col justify-between">
+                            <div>
+                                <h3 onclick="openProductModal(${p.id})" class="font-bold text-lg text-slate-900 hover:text-blue-600 cursor-pointer mb-1">${p.title}</h3>
+                                <p class="text-xs text-slate-500 line-clamp-2 mb-3">${p.desc}</p>
+                            </div>
+                            <div>
+                                <div class="flex items-baseline gap-2 mb-3">
+                                    <span class="text-xl font-bold text-blue-600">${p.price} ৳</span>
+                                    ${oldPriceHtml}
+                                </div>
+                                <div class="grid grid-cols-2 gap-2">
+                                    <button onclick="openProductModal(${p.id})" class="bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 px-3 rounded-lg text-sm transition">
+                                        অর্ডার করুন
+                                    </button>
+                                    <button onclick="directWaProduct(${p.id})" class="bg-green-50 hover:bg-green-100 text-green-700 border border-green-200 font-semibold py-2 px-3 rounded-lg text-sm transition flex items-center justify-center gap-1">
+                                        <i class="fab fa-whatsapp"></i> মেসেজ
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function directWaProduct(id) {
+            const p = products.find(item => item.id === id);
+            if (!p) return;
+            const waClean = settings.phone.startsWith('0') ? '88' + settings.phone : settings.phone;
+            const msg = `আসসালামু আলাইকুম, আমি "${p.title}" (মূল্য: ${p.price} টাকা) প্রোডাক্টটি অর্ডার করতে চাই।`;
+            window.open(`https://wa.me/${waClean}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        // Product Modal & Order Form
+        function openProductModal(id) {
+            selectedProduct = products.find(p => p.id === id);
+            if (!selectedProduct) return;
+
+            document.getElementById('order-prod-id').value = selectedProduct.id;
+            document.getElementById('modal-prod-img').src = selectedProduct.image;
+            document.getElementById('modal-prod-badge').innerText = selectedProduct.category === 'combo' ? '🔥 কম্ব প্যাক' : 'সিঙ্গেল গেঞ্জি';
+            document.getElementById('modal-prod-title').innerText = selectedProduct.title;
+            document.getElementById('modal-prod-price').innerText = selectedProduct.price + ' ৳';
+            document.getElementById('modal-prod-old-price').innerText = selectedProduct.oldPrice ? selectedProduct.oldPrice + ' ৳' : '';
+            document.getElementById('modal-prod-desc').innerText = selectedProduct.desc;
+
+            document.getElementById('cust-qty').value = 1;
+            updateBill();
+            document.getElementById('product-modal').classList.remove('hidden');
+        }
+
+        function closeProductModal() {
+            document.getElementById('product-modal').classList.add('hidden');
+        }
+
+        function updateBill() {
+            if (!selectedProduct) return;
+            const qty = parseInt(document.getElementById('cust-qty').value) || 1;
+            const delivery = parseInt(document.getElementById('cust-area').value) || 70;
+            const subtotal = selectedProduct.price * qty;
+            const total = subtotal + delivery;
+
+            document.getElementById('bill-subtotal').innerText = subtotal + ' ৳';
+            document.getElementById('bill-delivery').innerText = delivery + ' ৳';
+            document.getElementById('bill-total').innerText = total + ' ৳';
+        }
+
+        function submitOrder(e) {
+            e.preventDefault();
+            if (!selectedProduct) return;
+
+            const qty = parseInt(document.getElementById('cust-qty').value) || 1;
+            const delivery = parseInt(document.getElementById('cust-area').value) || 70;
+            const total = (selectedProduct.price * qty) + delivery;
+
+            const newOrder = {
+                id: 'ORD-' + Math.floor(1000 + Math.random() * 9000),
+                date: new Date().toLocaleDateString('bn-BD'),
+                productTitle: selectedProduct.title,
+                size: document.getElementById('cust-size').value,
+                qty: qty,
+                total: total,
+                customerName: document.getElementById('cust-name').value,
+                phone: document.getElementById('cust-phone').value,
+                address: document.getElementById('cust-address').value,
+                status: 'নতুন অর্ডার'
+            };
+
+            orders.unshift(newOrder);
+            localStorage.setItem('ws_orders', JSON.stringify(orders));
+
+            alert(`ধন্যবাদ ${newOrder.customerName}! আপনার অর্ডারটি সফলভাবে গৃহীত হয়েছে। অর্ডার আইডি: ${newOrder.id}। শীঘ্রই আমাদের প্রতিনিধি কল করবেন।`);
+            document.getElementById('order-form').reset();
+            closeProductModal();
+        }
+
+        function orderViaWhatsApp() {
+            if (!selectedProduct) return;
+            const name = document.getElementById('cust-name').value || 'কাস্টমার';
+            const phone = document.getElementById('cust-phone').value || 'দেওয়া হয়নি';
+            const size = document.getElementById('cust-size').value;
+            const qty = document.getElementById('cust-qty').value;
+            const address = document.getElementById('cust-address').value || 'দেওয়া হয়নি';
+            const total = document.getElementById('bill-total').innerText;
+
+            const waClean = settings.phone.startsWith('0') ? '88' + settings.phone : settings.phone;
+            const text = `নতুন অর্ডার:
+প্রোডাক্ট: ${selectedProduct.title}
+সাইজ: ${size} | পরিমাণ: ${qty}
+মোট বিল: ${total}
+নাম: ${name}
+মোবাইল: ${phone}
+ঠিকানা: ${address}`;
+            window.open(`https://wa.me/${waClean}?text=${encodeURIComponent(text)}`, '_blank');
+        }
+
+        // Reviews
+        function renderReviews() {
+            const grid = document.getElementById('reviews-grid');
+            grid.innerHTML = '';
+            reviews.forEach(r => {
+                const stars = '⭐'.repeat(r.rating);
+                grid.innerHTML += `
+                    <div class="bg-white p-4 rounded-xl border border-slate-200 shadow-sm">
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="font-bold text-slate-800">${r.name}</span>
+                            <span class="text-xs">${stars}</span>
+                        </div>
+                        <p class="text-sm text-slate-600">"${r.comment}"</p>
+                    </div>
+                `;
+            });
+        }
+
+        function openReviewModal() {
+            document.getElementById('review-modal').classList.remove('hidden');
+        }
+        function closeReviewModal() {
+            document.getElementById('review-modal').classList.add('hidden');
+        }
+        function submitReview(e) {
+            e.preventDefault();
+            const newRev = {
+                id: Date.now(),
+                name: document.getElementById('rev-name').value,
+                rating: parseInt(document.getElementById('rev-rating').value),
+                comment: document.getElementById('rev-comment').value
+            };
+            reviews.unshift(newRev);
+            localStorage.setItem('ws_reviews', JSON.stringify(reviews));
+            renderReviews();
+            e.target.reset();
+            closeReviewModal();
+            alert('আপনার মূল্যবান রিভিউয়ের জন্য ধন্যবাদ!');
+        }
+
+        // Admin Panel Logic
+        function openAdminLogin() {
+            document.getElementById('admin-pin-input').value = '';
+            document.getElementById('admin-login-modal').classList.remove('hidden');
+        }
+        function closeAdminLogin() {
+            document.getElementById('admin-login-modal').classList.add('hidden');
+        }
+        function verifyAdminPin() {
+            const entered = document.getElementById('admin-pin-input').value;
+            if (entered === settings.pin) {
+                closeAdminLogin();
+                openAdminDashboard();
+            } else {
+                alert('ভুল পিন কোড! সঠিক পিন দিন।');
+            }
+        }
+
+        function openAdminDashboard() {
+            renderAdminProducts();
+            renderAdminOrders();
+            renderAdminReviews();
+            document.getElementById('set-shop-name').value = settings.shopName;
+            document.getElementById('set-phone').value = settings.phone;
+            document.getElementById('set-pin').value = settings.pin;
+            document.getElementById('admin-dashboard-modal').classList.remove('hidden');
+        }
+        function closeAdminDashboard() {
+            document.getElementById('admin-dashboard-modal').classList.add('hidden');
+        }
+
+        function switchAdminTab(tab) {
+            ['products', 'orders', 'reviews', 'settings'].forEach(t => {
+                document.getElementById('admin-tab-' + t).classList.add('hidden');
+                document.getElementById('tab-btn-' + t).className = "admin-tab-btn text-slate-600 px-4 py-2 rounded-t-lg";
+            });
+            document.getElementById('admin-tab-' + tab).classList.remove('hidden');
+            document.getElementById('tab-btn-' + tab).className = "admin-tab-btn bg-white text-blue-600 px-4 py-2 rounded-t-lg border-t border-x border-slate-200";
+        }
+
+        // Gallery Image Compression & Upload
+        function handleGalleryImageUpload(event) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            const reader = new FileReader();
+            reader.onload = function(e) {
+                const img = new Image();
+                img.onload = function() {
+                    const canvas = document.createElement('canvas');
+                    const MAX_WIDTH = 600;
+                    let width = img.width;
+                    let height = img.height;
+
+                    if (width > MAX_WIDTH) {
+                        height *= MAX_WIDTH / width;
+                        width = MAX_WIDTH;
+                    }
+                    canvas.width = width;
+                    canvas.height = height;
+                    const ctx = canvas.getContext('2d');
+                    ctx.drawImage(img, 0, 0, width, height);
+
+                    uploadedBase64Image = canvas.toDataURL('image/jpeg', 0.75);
+                    const preview = document.getElementById('prod-img-preview');
+                    preview.src = uploadedBase64Image;
+                    preview.classList.remove('hidden');
+                    document.getElementById('prod-img-url').value = '';
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function saveProduct(e) {
+            e.preventDefault();
+            const editId = document.getElementById('edit-prod-id').value;
+            const title = document.getElementById('prod-title').value;
+            const category = document.getElementById('prod-cat').value;
+            const price = parseInt(document.getElementById('prod-price').value);
+            const oldPrice = parseInt(document.getElementById('prod-old-price').value) || null;
+            const desc = document.getElementById('prod-desc').value;
+            const urlInput = document.getElementById('prod-img-url').value;
+
+            let finalImg = uploadedBase64Image || urlInput;
+
+            if (editId) {
+                const index = products.findIndex(p => p.id == editId);
+                if (index !== -1) {
+                    if (!finalImg) finalImg = products[index].image;
+                    products[index] = { id: parseInt(editId), title, category, price, oldPrice, image: finalImg, desc };
+                }
+            } else {
+                if (!finalImg) {
+                    alert('দয়া করে গ্যালারি থেকে একটি ছবি সিলেক্ট করুন অথবা ছবির লিংক দিন।');
+                    return;
+                }
+                products.unshift({
+                    id: Date.now(),
+                    title, category, price, oldPrice, image: finalImg, desc
+                });
+            }
+
+            try {
+                localStorage.setItem('ws_products', JSON.stringify(products));
+                renderProducts();
+                renderAdminProducts();
+                resetProductForm();
+                alert('প্রোডাক্ট সফলভাবে সেভ হয়েছে!');
+            } catch (err) {
+                alert('ছবির সাইজ অনেক বড় হয়ে গেছে! অনুগ্রহ করে অপেক্ষাকৃত ছোট ছবি সিলেক্ট করুন।');
+            }
+        }
+
+        function editProduct(id) {
+            const p = products.find(item => item.id === id);
+            if (!p) return;
+            document.getElementById('form-prod-heading').innerText = 'প্রোডাক্ট এডিট করুন';
+            document.getElementById('edit-prod-id').value = p.id;
+            document.getElementById('prod-title').value = p.title;
+            document.getElementById('prod-cat').value = p.category;
+            document.getElementById('prod-price').value = p.price;
+            document.getElementById('prod-old-price').value = p.oldPrice || '';
+            document.getElementById('prod-desc').value = p.desc;
+            
+            uploadedBase64Image = '';
+            const preview = document.getElementById('prod-img-preview');
+            preview.src = p.image;
+            preview.classList.remove('hidden');
+            if (!p.image.startsWith('data:')) {
+                document.getElementById('prod-img-url').value = p.image;
+            }
+        }
+
+        function deleteProduct(id) {
+            if (!confirm('আপনি কি এই প্রোডাক্টটি ডিলিট করতে চান?')) return;
+            products = products.filter(p => p.id !== id);
+            localStorage.setItem('ws_products', JSON.stringify(products));
+            renderProducts();
+            renderAdminProducts();
+        }
+
+        function resetProductForm() {
+            document.getElementById('form-prod-heading').innerText = 'নতুন প্রোডাক্ট / কম্ব প্যাক যোগ করুন';
+            document.getElementById('edit-prod-id').value = '';
+            document.getElementById('prod-title').value = '';
+            document.getElementById('prod-price').value = '';
+            document.getElementById('prod-old-price').value = '';
+            document.getElementById('prod-desc').value = '';
+            document.getElementById('prod-img-url').value = '';
+            document.getElementById('prod-gallery-input').value = '';
+            document.getElementById('prod-img-preview').classList.add('hidden');
+            uploadedBase64Image = '';
+        }
+
+        function renderAdminProducts() {
+            const list = document.getElementById('admin-product-list');
+            list.innerHTML = '';
+            products.forEach(p => {
+                list.innerHTML += `
+                    <div class="flex items-center justify-between bg-white p-3 rounded-lg border border-slate-200 text-sm">
+                        <div class="flex items-center gap-3">
+                            <img src="${p.image}" class="w-12 h-12 object-cover rounded">
+                            <div>
+                                <div class="font-bold">${p.title}</div>
+                                <div class="text-xs text-slate-500">${p.price} টাকা | ${p.category === 'combo' ? 'কম্ব প্যাক' : 'সিঙ্গেল'}</div>
+                            </div>
+                        </div>
+                        <div class="flex gap-2">
+                            <button onclick="editProduct(${p.id})" class="bg-amber-100 text-amber-800 px-3 py-1 rounded font-medium">এডিট</button>
+                            <button onclick="deleteProduct(${p.id})" class="bg-red-100 text-red-700 px-3 py-1 rounded font-medium">ডিলিট</button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function renderAdminOrders() {
+            document.getElementById('admin-order-count').innerText = orders.length;
+            const list = document.getElementById('admin-orders-list');
+            if (orders.length === 0) {
+                list.innerHTML = `<p class="text-sm text-slate-500 text-center py-6">এখনো কোনো অর্ডার আসেনি।</p>`;
+                return;
+            }
+            list.innerHTML = '';
+            orders.forEach((o, idx) => {
+                list.innerHTML += `
+                    <div class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-sm flex flex-col sm:flex-row justify-between gap-3">
+                        <div>
+                            <div class="font-bold text-blue-700">${o.id} - ${o.productTitle}</div>
+                            <div class="text-xs text-slate-600 mt-1">কাস্টমার: <b>${o.customerName}</b> | ফোন: <a href="tel:${o.phone}" class="text-blue-600 underline">${o.phone}</a></div>
+                            <div class="text-xs text-slate-600">সাইজ: ${o.size} | পরিমাণ: ${o.qty} | মোট বিল: <b>${o.total} টাকা</b></div>
+                            <div class="text-xs text-slate-500 mt-0.5">ঠিকানা: ${o.address}</div>
+                        </div>
+                        <div class="flex sm:flex-col justify-between items-end gap-2">
+                            <select onchange="updateOrderStatus(${idx}, this.value)" class="px-2 py-1 border border-slate-300 rounded text-xs bg-white">
+                                <option value="নতুন অর্ডার" ${o.status === 'নতুন অর্ডার' ? 'selected' : ''}>নতুন অর্ডার</option>
+                                <option value="কনফার্মড" ${o.status === 'কনফার্মড' ? 'selected' : ''}>কনফার্মড</option>
+                                <option value="ডেলিভারি সম্পন্ন" ${o.status === 'ডেলিভারি সম্পন্ন' ? 'selected' : ''}>ডেলিভারি সম্পন্ন</option>
+                                <option value="বাতিল" ${o.status === 'বাতিল' ? 'selected' : ''}>বাতিল</option>
+                            </select>
+                            <button onclick="deleteOrder(${idx})" class="text-xs text-red-600 hover:underline">মুছে ফেলুন</button>
+                        </div>
+                    </div>
+                `;
+            });
+        }
+
+        function updateOrderStatus(idx, status) {
+            orders[idx].status = status;
+            localStorage.setItem('ws_orders', JSON.stringify(orders));
+        }
+
+        function deleteOrder(idx) {
+            orders.splice(idx, 1);
+            localStorage.setItem('ws_orders', JSON.stringify(orders));
+            renderAdminOrders();
+        }
+
+        function clearAllOrders() {
+            if (!confirm('সব অর্ডার মুছে ফেলতে চান?')) return;
+            orders = [];
+            localStorage.setItem('ws_orders', JSON.stringify(orders));
+            renderAdminOrders();
+        }
+
+        function renderAdminReviews() {
+            const list = document.getElementById('admin-reviews-list');
+            list.innerHTML = '';
+            reviews.forEach(r => {
+                list.innerHTML += `
+                    <div class="flex justify-between items-center bg-slate-50 p-3 rounded-lg border border-slate-200 text-sm">
+                        <div>
+                            <span class="font-bold">${r.name}</span> (${r.rating}⭐): <span class="text-slate-600">${r.comment}</span>
+                        </div>
+                        <button onclick="deleteReview(${r.id})" class="text-red-600 text-xs font-semibold">ডিলিট</button>
+                    </div>
+                `;
+            });
+        }
+
+        function deleteReview(id) {
+            reviews = reviews.filter(r => r.id !== id);
+            localStorage.setItem('ws_reviews', JSON.stringify(reviews));
+            renderReviews();
+            renderAdminReviews();
+        }
+
+        function saveShopSettings(e) {
+            e.preventDefault();
+            settings.shopName = document.getElementById('set-shop-name').value;
+            settings.phone = document.getElementById('set-phone').value;
+            settings.pin = document.getElementById('set-pin').value;
+            localStorage.setItem('ws_settings', JSON.stringify(settings));
+            applySettings();
+            alert('দোকানের সেটিংস সফলভাবে আপডেট হয়েছে!');
+        }
+
+        // Export Updated HTML with embedded products & settings
+        function exportUpdatedHtmlFile() {
+            let currentHtml = document.documentElement.outerHTML;
+            const prodJson = JSON.stringify(products);
+            const setJson = JSON.stringify(settings);
+            const revJson = JSON.stringify(reviews);
+
+            currentHtml = currentHtml.replace(/const defaultSettings = \{[\s\S]*?\};/, `const defaultSettings = ${setJson};`);
+            currentHtml = currentHtml.replace(/const defaultProducts = \[[\s\S]*?\];/, `const defaultProducts = ${prodJson};`);
+            currentHtml = currentHtml.replace(/const defaultReviews = \[[\s\S]*?\];/, `const defaultReviews = ${revJson};`);
+
+            const blob = new Blob(["<!DOCTYPE html>
+" + currentHtml], { type: "text/html;charset=utf-8" });
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement("a");
+            a.href = url;
+            a.download = "index.html";
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        function scrollToTop() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        init();
+    </script>
+</body>
+</html>
